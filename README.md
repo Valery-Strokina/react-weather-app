@@ -1,13 +1,15 @@
 # React Weather App
 
-A weather app rebuilt in React (SheCodes). It fetches live data from a weather API, shows the current temperature, date and conditions for any city, and is split into reusable components.
-
-Live site: https://endearing-scone-82f5ce.netlify.app/
+A weather app rebuilt in React as part of the SheCodes programme. It fetches live data from a weather API and shows the current temperature, date and conditions for any city. The interface is split into reusable components.
 
 Built with React (Create React App), JavaScript, HTML and CSS.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Status
 
-### `npm run build` fails to minify
+The live demo used the course API key, which is no longer active, so the hosted version no longer loads data. The code still works with your own OpenWeather API key.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Run locally
+
+1. `npm install`
+2. Add your own API key in the API call in `src`
+3. `npm start` and open http://localhost:3000
